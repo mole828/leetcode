@@ -83,7 +83,7 @@ class Solution {
         val map = mappings.map { (a,b) -> a to b }.toSet()
         for (right in sub.length..s.length) {
             val c = s.subSequence(right-sub.length, right)
-            if (c.zip(sub).none { (a, b) ->
+            if (sub.zip(c).none { (a, b) ->
                 a != b && (a to b) !in map
             }) return true
         }
