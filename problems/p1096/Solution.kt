@@ -6,7 +6,7 @@ package p1096
  */
 // @lc code=start
 class Solution {
-    sealed interface Node {
+    private sealed interface Node {
         val parent: Node?
 
         class CharNode(

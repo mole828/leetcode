@@ -84,7 +84,7 @@
 package p3161
 // @lc code=start
 class Solution {
-    class Node(val key: Int) {
+    private class Node(val key: Int) {
         val priority = nextRand()
         var left: Node? = null
         var right: Node? = null
